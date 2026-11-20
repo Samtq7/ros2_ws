@@ -27,7 +27,10 @@ setup(
         "number_sayac = my_py_pkg.number_sayac:main",
         "number_abone = my_py_pkg.number_abone:main",
         "number_publisher = my_py_pkg.number_publisher:main",
-        "number_counter = my_py_pkg.number_counter:main"
+        "number_counter = my_py_pkg.number_counter:main",
+        "add_two_ints_server = my_py_pkg.add_two_ints_server:main",
+        "add_two_ints_client_no_oop = my_py_pkg.add_two_ints_client_no_oop:main",
+        "add_two_ints_client = my_py_pkg.add_two_ints_client:main"
         ],
     },
 )
