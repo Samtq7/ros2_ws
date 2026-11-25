@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 import rclpy
 from rclpy.node import Node
 from example_interfaces.msg import Int64
@@ -6,15 +5,14 @@ from example_interfaces.msg import Int64
 class NumberPublisherNode(Node):
     def __init__(self):
         super().__init__("number_publisher")
-        self.number = 2 
-        self.number_publisher_ = self.create_publisher(Int64, "number", 10)
-        self.number_timer_ = self.create_timer(1.0, self.publish_number)
-        self.get_logger().info("Number publisher has been started.")
-    
+        self.publisher_ = self.create_publisher(Int64, "number", 10)
+        self.timer_ = self.create_timer(1.0, self.publish_number)
+        self.get_logger().info("Number Publisher has been started.")
+
     def publish_number(self):
         msg = Int64()
-        msg.data = self.number
-        self.number_publisher_.publish(msg)
+        msg.data = 2
+        self.publisher_.publish(msg)
 
 
 def main(args=None):
@@ -23,6 +21,5 @@ def main(args=None):
     rclpy.spin(node)
     rclpy.shutdown()
 
-
-    if __name__ == "__main__":
-        main()
+if __name__ == "__main__":
+    main()

@@ -24,13 +24,15 @@ setup(
     },
     entry_points={
         'console_scripts': [
-        "number_sayac = my_py_pkg.number_sayac:main",
-        "number_abone = my_py_pkg.number_abone:main",
-        "number_publisher = my_py_pkg.number_publisher:main",
-        "number_counter = my_py_pkg.number_counter:main",
         "add_two_ints_server = my_py_pkg.add_two_ints_server:main",
         "add_two_ints_client_no_oop = my_py_pkg.add_two_ints_client_no_oop:main",
-        "add_two_ints_client = my_py_pkg.add_two_ints_client:main"
+        "add_two_ints_client = my_py_pkg.add_two_ints_client:main",
+        "temperature_sensor = my_py_pkg.temperature_sensor:main",
+        "temperature_monitor = my_py_pkg.temperature_monitor:main",
+        "number_publisher = my_py_pkg.number_publisher:main",
+        "counter_manager = my_py_pkg.counter_manager:main",
+        "counter_display = my_py_pkg.counter_display:main",
+        "reset_client = my_py_pkg.reset_client:main"
         ],
     },
 )

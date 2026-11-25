@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+           "includePath": [
+    "${workspaceFolder}/**",
+    "/home/samet/ros2_jazzy/install/**/include/**",
+    "/home/samet/ros2_ws/install/**/include/**"
+],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang-18",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "linux-clang-x64"
+        }
+    ],
+    "version": 4
+}
