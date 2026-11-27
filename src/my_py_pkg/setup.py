@@ -32,7 +32,8 @@ setup(
         "number_publisher = my_py_pkg.number_publisher:main",
         "counter_manager = my_py_pkg.counter_manager:main",
         "counter_display = my_py_pkg.counter_display:main",
-        "reset_client = my_py_pkg.reset_client:main"
+        "reset_client = my_py_pkg.reset_client:main",
+        "dragon_controller = my_py_pkg.dragon_controller:main"
         ],
     },
 )
