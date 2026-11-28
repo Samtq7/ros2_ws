@@ -33,7 +33,10 @@ setup(
         "counter_manager = my_py_pkg.counter_manager:main",
         "counter_display = my_py_pkg.counter_display:main",
         "reset_client = my_py_pkg.reset_client:main",
-        "dragon_controller = my_py_pkg.dragon_controller:main"
+        "dragon_controller = my_py_pkg.dragon_controller:main",
+        "order_client = my_py_pkg.order_client:main",
+        "warehouse_controller = my_py_pkg.warehouse_controller:main",
+        "warehouse_gui = my_py_pkg.warehouse_gui:main",
         ],
     },
 )
