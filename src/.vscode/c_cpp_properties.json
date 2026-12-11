@@ -5,7 +5,8 @@
            "includePath": [
     "${workspaceFolder}/**",
     "/home/samet/ros2_jazzy/install/**/include/**",
-    "/home/samet/ros2_ws/install/**/include/**"
+    "/home/samet/ros2_ws/install/**/include/**",
+    "/home/samet/ros2_ws/install/my_robot_interfaces/include/**"
 ],
             "defines": [],
             "compilerPath": "/usr/bin/clang-18",
